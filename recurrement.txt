@@ -1,0 +1,5 @@
+streamlit
+joblib
+pandas
+numpy
+scikit-learn  # if you're also using sklearn
